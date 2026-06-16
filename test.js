@@ -1,1 +1,2 @@
-const = 'ABC'
+const value = 'ABC'
+console.log(value)
